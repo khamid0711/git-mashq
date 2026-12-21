@@ -20,3 +20,5 @@ asaxiy = "asaxiy:main"
 requires = ["uv_build>=0.13.8,<0.14.0"]
 build-backend = "uv_build"
 DATABASE_URL = "postgresql+psycopg://postgres:D18111811h.@localhost:5432/asaxiy_db"
+[tool.uv]
+package = false
