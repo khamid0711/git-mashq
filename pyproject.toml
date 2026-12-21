@@ -1,0 +1,22 @@
+[project]
+name = "asaxiy"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiogram>=3.31,<4",
+    "psycopg[binary]>=3.3.10",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "python-dotenv>=1.2.4",
+    "sqlmodel>=0.0.50",
+]
+
+[project.scripts]
+asaxiy = "asaxiy:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
+DATABASE_URL = "postgresql+psycopg://postgres:D18111811h.@localhost:5432/asaxiy_db"
